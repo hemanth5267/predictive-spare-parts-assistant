@@ -1,9 +1,0 @@
-{
-  "buildCommand": "cd spareparts-frontend && npm ci && npm run build",
-  "outputDirectory": "spareparts-frontend/dist",
-  "routes": [
-    { "src": "/api(?:/.*)?", "dest": "/api/index.py" },
-    { "handle": "filesystem" },
-    { "src": "/.*", "dest": "/index.html" }
-  ]
-}
