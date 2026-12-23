@@ -7,3 +7,4 @@ __pycache__/
 spareparts-frontend/node_modules/
 spareparts-frontend/dist/
 .DS_Store
+.vercel
